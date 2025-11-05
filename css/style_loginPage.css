@@ -3,6 +3,12 @@
     border:0;
 }
 
+body{
+    display: flex;
+    flex-direction: column;
+    
+}
+
 .header .logo{
     background: url(../assets/logos/logo.png) no-repeat;
     background-size: contain;
@@ -145,6 +151,7 @@
 }
 
 .content{
+    display: flex;
     background-image: url(../assets/images/login_background.jpg);
     background-repeat: no-repeat;
     background-size: cover;
@@ -152,7 +159,9 @@
     background-attachment: fixed;
     background-color:#5f9ffc;
     height:648px;
+    min-height: calc(100vh - 90px);
     width: 100%;
+    flex-grow: 1;
 }
 
 .content .title{
